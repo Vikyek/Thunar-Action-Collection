@@ -16,3 +16,6 @@
 [submodule "Windows-Segregation"]
 	path = Windows-Segregation
 	url = https://github.com/Vikyek/Windows-Segregation.git
+[submodule "thunar-admin"]
+	path = thunar-admin
+	url = https://github.com/Vikyek/thunar-admin.git

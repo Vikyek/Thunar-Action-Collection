@@ -78,7 +78,12 @@ Once installed and configured in `~/.config/Thunar/uca.xml`, right-click on any 
 * **Usage:** Select folder/links, right-click ➔ **Translate Symlinks to Relative**.
 * **Command:** `thunar-symlink-translator %F`
 
-### 7. Edit as Administrator (sudoedit)
+### 7. [thunar-admin](https://github.com/Vikyek/thunar-admin)
+* **Description:** Custom Thunar package source that builds Thunar with `admin://` support for privileged file-manager actions.
+* **Usage:** Build/install the package from the `thunar-admin/PKGBUILD` submodule; use the installed Thunar actions as documented by the package.
+* **Source:** `thunar-admin/PKGBUILD`
+
+### 8. Edit as Administrator (sudoedit)
 * **Description:** Securely edits text files with root privileges using your default `$EDITOR` via standard `sudoedit`.
 * **Usage:** Right-click text file ➔ **Edit as Administrator (sudoedit)**.
 * **Command:** `exo-open --launch TerminalEmulator sudoedit %f`
@@ -107,7 +112,7 @@ These actions are registered in your Thunar configuration (`~/.config/Thunar/uca
     <icon>folder-symbolic</icon>
     <name>Segregate Windows Files</name>
     <unique-id>1779351144290246-4</unique-id>
-    <command>python3 /home/v/Projects/Thunar-Action/Windows-Segregation/cli.py --notify %F</command>
+    <command>python3 /home/v/Projects/Thunar-Action-Collection/Windows-Segregation/cli.py --notify %F</command>
     <description>Scan and move Windows-only files and folders to a Windows directory</description>
     <patterns>*</patterns>
     <directories/>
@@ -118,7 +123,7 @@ These actions are registered in your Thunar configuration (`~/.config/Thunar/uca
     <icon>system-run</icon>
     <name>Resolve Placeholders (Rsync)</name>
     <unique-id>1779351144290246-5</unique-id>
-    <command>python3 /home/v/Projects/Thunar-Action/Placeholder-Rsync-Resolver/cli.py --src %f --notify</command>
+    <command>python3 /home/v/Projects/Thunar-Action-Collection/Placeholder-Rsync-Resolver/cli.py --src %f --notify</command>
     <description>Fetch full-size files for 0-byte placeholders via rsync</description>
     <patterns>*</patterns>
     <directories/>
@@ -129,7 +134,7 @@ These actions are registered in your Thunar configuration (`~/.config/Thunar/uca
     <icon>edit-paste</icon>
     <name>Paste (Dereference Links)</name>
     <unique-id>1779351144290246-6</unique-id>
-    <command>python3 /home/v/Projects/Thunar-Action/Thunar-Paste-Dereference/cli.py %f</command>
+    <command>python3 /home/v/Projects/Thunar-Action-Collection/Thunar-Paste-Dereference/cli.py %f</command>
     <description>Paste copied files but replace links with their target files/directories</description>
     <patterns>*</patterns>
     <directories/>
@@ -140,7 +145,7 @@ These actions are registered in your Thunar configuration (`~/.config/Thunar/uca
     <icon>image-x-generic</icon>
     <name>Convert to WebP</name>
     <unique-id>1779351144290246-7</unique-id>
-    <command>python3 /home/v/Projects/Thunar-Action/Thunar-Webp-Optimizer/cli.py %F</command>
+    <command>python3 /home/v/Projects/Thunar-Action-Collection/Thunar-Webp-Optimizer/cli.py %F</command>
     <description>Convert selected images to WebP format</description>
     <patterns>*</patterns>
     <image-files/>
@@ -151,7 +156,7 @@ These actions are registered in your Thunar configuration (`~/.config/Thunar/uca
     <icon>emblem-symbolic-link</icon>
     <name>Translate Symlinks to Relative</name>
     <unique-id>1779351144290246-8</unique-id>
-    <command>python3 /home/v/Projects/Thunar-Action/Thunar-Symlink-Translator/cli.py %F</command>
+    <command>python3 /home/v/Projects/Thunar-Action-Collection/Thunar-Symlink-Translator/cli.py %F</command>
     <description>Convert absolute symbolic links to portable relative ones</description>
     <patterns>*</patterns>
     <directories/>
