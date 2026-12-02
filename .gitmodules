@@ -19,3 +19,6 @@
 [submodule "thunar-admin"]
 	path = thunar-admin
 	url = https://github.com/Vikyek/thunar-admin.git
+[submodule "thunar-admin-git"]
+	path = thunar-admin-git
+	url = https://github.com/Vikyek/thunar-admin-git.git

@@ -78,10 +78,10 @@ Once installed and configured in `~/.config/Thunar/uca.xml`, right-click on any 
 * **Usage:** Select folder/links, right-click ➔ **Translate Symlinks to Relative**.
 * **Command:** `thunar-symlink-translator %F`
 
-### 7. [thunar-admin](https://github.com/Vikyek/thunar-admin)
-* **Description:** Custom Thunar package source that builds Thunar with `admin://` support for privileged file-manager actions.
-* **Usage:** Build/install the package from the `thunar-admin/PKGBUILD` submodule; use the installed Thunar actions as documented by the package.
-* **Source:** `thunar-admin/PKGBUILD`
+### 7. [thunar-admin](https://github.com/Vikyek/thunar-admin) & [thunar-admin-git](https://github.com/Vikyek/thunar-admin-git)
+* **Description:** Custom Thunar AUR packages (`thunar-admin` for stable releases, `thunar-admin-git` for the `xfce-4.20` VCS branch) that build Thunar with `admin://` UCA support for privileged file-manager actions.
+* **Usage:** Build/install from either the `thunar-admin/PKGBUILD` or `thunar-admin-git/PKGBUILD` submodule; use the installed Thunar actions as documented by the package.
+* **Source:** `thunar-admin/PKGBUILD` / `thunar-admin-git/PKGBUILD`
 
 ### 8. Edit as Administrator (sudoedit)
 * **Description:** Securely edits text files with root privileges using your default `$EDITOR` via standard `sudoedit`.
